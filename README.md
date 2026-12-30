@@ -1,6 +1,6 @@
 # Hi, I'm Sean O'Toole👋
 
-I'm a data scientist and biologist (PhD) working across computational biology, AI and multi-omics data. I enjoy tackling complex biological questions, from the initial processing of raw data to the generation of productionized workflows that generate reproducible results, as well as utilizing my scientific experience to support translational research and improve healthcare.
+I'm a data scientist and biologist (PhD) working across computational biology, machine learning, AI and multi-omics dataset analyses. I enjoy tackling complex biological questions, from the initial processing of raw data to the generation of productionized workflows that generate reproducible results, as well as utilizing my scientific experience to support translational research and improve healthcare.
 
 **A note on my commit history:** it doesn't fully reflect my coding experience. Before 2024, my work was mainly in private Subversion repositories. More recently, much of it has been proprietary consulting for pharma, biotech and academic clients.
 
