@@ -1,13 +1,16 @@
-### Hi there! Welcome to my Github Profile! 👋
+# Hi, I'm Sean O'Toole👋
 
-I'm a molecular biologist, systems biologist, and data scientist! This Github page is largely meant to highlight some notable past projects as well as what I am working on at the moment. I'm interested in learning new concepts, developing my skill set, and making impactful contributions to healthcare. In my free time, I enjoy being with my family, exercising, traveling, and occasionally video gaming.
+I'm a data scientist and biologist (PhD) working across computational biology, machine learning and multi-omics data. I enjoy turning complex biological data into reproducible analyses that people can use, with the aim of improving healthcare.
 
-**Please be advised that the commit history does not fully reflect my coding experience, as much of my work was done previously with private subversion repositories.**
+**A note on my commit history:** it doesn't fully reflect my coding experience. Much of my recent work was proprietary consulting for pharma, biotech and academic clients, and some earlier projects were in private repositories.
 
-Check out my [personal website](https://sean-otoole.github.io/) to see some of the projects I've worked on. 
+**What you'll find here:** a selection of past public projects, plus things I'm currently exploring.
 
-<!--
-**seanotoole/seanotoole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Areas I work in:** single-cell and spatial omics, imaging data, machine learning and AI, and reproducible pipelines
+
+More about my projects on my [personal website](https://sean-otoole.github.io/).
+
+Outside work, I enjoy family time, exercise, travel and the occasional video game.
 
 
 
